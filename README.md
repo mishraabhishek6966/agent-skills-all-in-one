@@ -1,0 +1,217 @@
+# Agent Skills All-in-One
+
+<p align="center">
+  <strong>1,605 ready-to-use agent skills from 33 open-source repos — in one place.</strong><br>
+  Copy a skill into Claude Code, Codex, or any agent that reads <code>SKILL.md</code>, and it just works.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/skills-1%2C605-blue" alt="1,605 skills">
+  <img src="https://img.shields.io/badge/source%20repos-33-black" alt="33 source repos">
+  <img src="https://img.shields.io/badge/license-MIT*-green" alt="MIT for the collection">
+  <img src="https://img.shields.io/badge/verbatim-100%25%20unaltered-orange" alt="100% unaltered">
+  <img src="https://img.shields.io/badge/files-3%2C996-blue" alt="3,996 files">
+</p>
+
+<p align="center">
+  <a href="#quick-start">⬇ Get started</a> ·
+  <a href="#categories">Browse categories</a> ·
+  <a href="#sources--credits---all-33-repos">All 33 sources</a>
+</p>
+
+| | |
+|---|---|
+| **Skills** | **1,605** |
+| **Source repos combined** | **33** |
+| **Categories** | **7** |
+| **Files verified identical** | **3,977** |
+| **Size** | 25 MB zipped · 65 MB unzipped |
+| **Duplicates skipped** | 152 exact duplicates |
+
+> *MIT covers only this collection's own files. Every skill inside keeps the license its author shipped — see [License](#license).
+
+## Contents
+
+- [What is this?](#what-is-this)
+- [Categories](#categories)
+- [Quick start](#quick-start)
+- [Repo structure](#repo-structure)
+- [Sources & credits — all 33 repos](#sources--credits---all-33-repos)
+- [License](#license)
+- [How this was built](#how-this-was-built)
+- [Contributing](#contributing)
+
+## What is this?
+
+Every skill in this repo started life in a different GitHub project. Hunting across 33 repos to find the right workflow is slow — so this collection brings them together, **exactly as the original authors wrote them**, with their licenses and credits kept in place.
+
+Open **SKILLS.md**, find the workflow you need, copy that one folder into your agent — done. No build step, no conversion, no edits.
+
+- ✅ **Verbatim, always.** 3,977 files checked byte-for-byte against their sources.
+- ✅ **Credit where it's due.** Every source is listed below and in **ATTRIBUTION.md**.
+- ✅ **Licenses preserved.** Each folder keeps its original license. MIT covers only this collection's own files.
+
+> **About the large tools** — MuJoCo, REA and Topcoat aren't skills, so they aren't vendored as code in this collection. They're included as clearly labelled guides that point you to the original project.
+
+## Categories
+
+| Category | Skills | What you can do with them |
+|---|---:|---|
+| 📊 **Presentations & Documents** | 990 | PowerPoint & McKinsey-style decks, Word, Excel, PDFs, frontend design, docs co-authoring — including official pptx / docx / xlsx / pdf skills |
+| 💻 **Coding, Thinking & Architecture** | 542 | TDD, code review, debugging, refactoring, system design & architecture. Python, TypeScript, React, Next.js, Django, Laravel, Rust, Go — plus Karpathy-style thinking and 481 Copilot-style skills |
+| 🎬 **Video & Media** | 25 | Explainer videos, AI presenters & influencers, short-form video, Seedance 2 generation, editing and media workflows |
+| 🔎 **Deep Research** | 19 | Structured research, multi-step investigation, fact-checking and synthesis — including DeerFlow and open deep-research workflows |
+| 🛠️ **Tools** | 16 | MuJoCo physics, Topcoat (Rust), reverse engineering with REA, and other developer tooling guides |
+| 🎨 **Web UI / UX & Design** | 10 | Modern interfaces, design systems, scroll animation and polished web experiences |
+| 🤖 **Agents & Memory** | 3 collections | Multi-agent systems, very long context, and 500 AI agent project examples to learn from |
+
+The full catalog — every skill, its source, license, and status — is in [`SKILLS.md`](./SKILLS.md). The build audit log for all 33 sources is in [`INVENTORY.md`](./INVENTORY.md).
+
+## Quick start
+
+### 1. Clone the repo
+
+```bash
+git clone <your-repo-url> agent-skills-all-in-one
+cd agent-skills-all-in-one
+```
+
+### 2. Find your skill
+
+Search [`SKILLS.md`](./SKILLS.md) or browse by category in `skills/`.
+
+### 3. Drop it in
+
+Copy the skill folder into your agent. It activates automatically for that task.
+
+```bash
+# Claude Code — copy one skill into your personal skills folder
+cp -r skills/presentations/anthropics/pptx ~/.claude/skills/
+
+# or into a single project only
+cp -r skills/coding/awesome-copilot/<skill-name> ./.claude/skills/
+```
+
+Works the same way for Codex and any other agent that reads `SKILL.md` — just use that agent's skills folder.
+
+### Push your own copy to GitHub
+
+```bash
+git init && git add . && git commit -m "Agent Skills All-in-One: 1,605 skills from 33 repos"
+git branch -M main
+git remote add origin https://github.com/<your-username>/agent-skills-all-in-one.git
+git push -u origin main
+```
+
+## Repo structure
+
+```
+agent-skills-all-in-one/
+├── README.md          ← you are here
+├── SKILLS.md          ← searchable index of all 1,605 skills
+├── ATTRIBUTION.md     ← full credits for all 33 sources
+├── INVENTORY.md       ← every file + its license
+├── LICENSE            ← MIT, for this collection only
+└── skills/
+    ├── presentations/     990 skills
+    ├── coding/            542 skills
+    ├── video-media/        25 skills
+    ├── deep-research/      19 skills
+    ├── tools/              16 skills
+    ├── web-ui-ux/          10 skills
+    └── agents-memory/       3 collections
+```
+
+## What each skill folder contains
+
+- `SKILL.md` — the skill itself, exactly as published upstream.
+- Supporting files (scripts, references, templates, demo media) where the original skill shipped them.
+- `LICENSE` / `LICENSE.txt` — the original license, preserved verbatim at the collection level (and per skill where the source shipped one that way).
+
+Attribution for every skill (source repository, owner, license) is in [`ATTRIBUTION.md`](./ATTRIBUTION.md) and [`SKILLS.md`](./SKILLS.md). No attribution files were added inside `skills/` — the folders contain only the upstream files (plus the 12 labelled guides).
+
+## Sources & credits — all 33 repos
+
+Every skill belongs to its original author. Go star the originals — they did the work.
+
+### Presentations (5 repos)
+
+- [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for presentations & workflows
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — Large all-in-one skill collection
+- [likaku/Mck-ppt-design-skill](https://github.com/likaku/Mck-ppt-design-skill) — McKinsey-style presentation design
+- [siril9/presentation-skill](https://github.com/siril9/presentation-skill) — Presentation generation
+- [anthropics/skills](https://github.com/anthropics/skills) — Anthropic's official skills
+
+### Video & media (10 repos)
+
+- [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) — Media & creative skills
+- [iart-ai/explainer-video-skills](https://github.com/iart-ai/explainer-video-skills) — Explainer video production
+- [cclank/lanshu-create-ai-presenter-video](https://github.com/cclank/lanshu-create-ai-presenter-video) — AI presenter videos
+- [video-db/skills](https://github.com/video-db/skills) — VideoDB workflows
+- [Bomx/super-video-maker-skill](https://github.com/Bomx/super-video-maker-skill) — End-to-end video making
+- [SamurAIGPT/AI-Influencer-Generator](https://github.com/SamurAIGPT/AI-Influencer-Generator) — AI influencer generation
+- [beatra-ai/ai-video-generator-skill](https://github.com/beatra-ai/ai-video-generator-skill) — AI video generation
+- [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) — Open generative AI studio
+- [dexhunter/seedance2-skill](https://github.com/dexhunter/seedance2-skill) — Seedance 2 video skill
+- [SamurAIGPT/seedance-2-generator](https://github.com/SamurAIGPT/seedance-2-generator) — Seedance 2 generator
+
+### Deep research (4 repos)
+
+- [Weizhena/Deep-Research-skills](https://github.com/Weizhena/Deep-Research-skills) — Deep research skills
+- [pminervini/deep-research-mcp](https://github.com/pminervini/deep-research-mcp) — Deep research MCP server
+- [bytedance/deer-flow](https://github.com/bytedance/deer-flow/blob/main/skills/public/deep-research/SKILL.md) — DeerFlow deep-research skill
+- [nickscamara/open-deep-research](https://github.com/nickscamara/open-deep-research) — Open deep research
+
+### Web UI / UX & design (3 repos)
+
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — UI/UX design skill
+- [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) — Scroll animation craft
+- [meta/astryx](https://github.com/meta/astryx) — Meta design tooling
+
+### Coding, thinking & architecture (6 repos)
+
+- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — Karpathy-style thinking skills
+- [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) — Thinking frameworks
+- [ersinkoc/project-architect](https://github.com/ersinkoc/project-architect) — Project architecture
+- [github/awesome-copilot](https://github.com/github/awesome-copilot) — 481 Copilot-style skills & prompts
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — Engineering agent skills
+- [morluto/rea](https://github.com/morluto/rea) — Reverse engineering anything — guide
+
+### Agents & memory (3 repos)
+
+- [Anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent) — Multi-agent framework
+- [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) — Very long context
+- [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) — 500 agent project examples
+
+### Related tools (2 repos · guides, not vendored code)
+
+- [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) — Physics simulation — guide
+- [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat) — Rust framework — guide
+
+## License
+
+**MIT for the collection, original licenses for the skills.** The README, index, and curation in this repo are MIT. Every skill inside keeps the license its author shipped — see the LICENSE file in each folder and **INVENTORY.md** before redistributing a specific skill.
+
+Two sources had **no license found** (all rights reserved by default): Bomx's super-video-maker and SamurAIGPT's seedance-2-generator. Bomx's skill files are included verbatim for reference with full attribution; if the owner asks for removal, they will be removed on request. Seedance-2-generator has no skill file in its repo, so it is represented by an original guide only — no upstream files were copied for it.
+
+Large codebases (MuJoCo, Topcoat, REA, Astryx, DeerFlow, Suparagent, billion-context, 500-AI-Agents-Projects, Open-Generative-AI, AI-Influencer-Generator, Open Deep Research, Seedance-2-Generator) were **not vendored** — only their small skill definitions (where they exist) were copied verbatim, plus the 12 original guide skills that are clearly labelled as guides and link back to the upstream projects. The guides are not the original tools.
+
+No GPL/AGPL/LGPL content is included. Trademarks belong to their owners; this collection is independent and is not affiliated with, endorsed by, or sponsored by any upstream project.
+
+Found your work here and want a credit changed or a skill removed? Open an issue — it will be fixed promptly.
+
+## How this was built
+
+1. Each of the 33 source repositories was cloned (`git clone --depth 1`).
+2. Its license was read and recorded.
+3. Permissive and no-license sources: skill files copied verbatim, with attribution and the original license preserved. Byte-identical duplicate files were kept once; same-name collisions were resolved by suffixing the folder name.
+4. Huge non-skill codebases: not vendored. Only their skill definitions were copied, plus original guide skills clearly labelled as guides.
+5. Verified: every copied file checked byte-for-byte against its source (see `INVENTORY.md`), every `SKILL.md` checked for valid frontmatter, no GPL text, no secrets, no leftover placeholders.
+
+Full detail: [`INVENTORY.md`](./INVENTORY.md).
+
+## Contributing
+
+See [`CONTRIBUTING.md`](./CONTRIBUTING.md). The short version: never rewrite, reword, or edit anyone else's skill; copy verbatim with the original `LICENSE` and attribution; never copy GPL work; never commit secrets or large binaries.
+
+Want to add a skill? Fork, add the folder verbatim with its license, update SKILLS.md and ATTRIBUTION.md, and open a PR.

@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+# builds & caches
+build/
+dist/
+*.egg-info/
+.cache/
+# secrets — never commit these
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
