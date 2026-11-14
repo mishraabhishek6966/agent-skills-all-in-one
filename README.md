@@ -113,7 +113,7 @@ agent-skills-all-in-one/
 ├── ATTRIBUTION.md     ← full credits for all 56 sources
 ├── INVENTORY.md       ← every file + its license
 ├── LICENSE            ← MIT, for this collection only
-└── skills/
+├── skills/
     ├── presentations/     991 skills
     ├── coding/            664 skills
     ├── video-media/        41 skills
@@ -122,8 +122,8 @@ agent-skills-all-in-one/
     ├── web-ui-ux/          33 skills
     ├── agents-memory/       4 skills
     ├── marketing/          53 skills
-    ├── science/           177 skills
-    └── projects/          MuJoCo + REA, vendored in full (not skills)
+    └── science/           177 skills
+└── projects/          MuJoCo + REA, vendored in full (not skills)
 ```
 
 ## What each skill folder contains
