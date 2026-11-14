@@ -1,12 +1,12 @@
 # Skills Catalog
 
-1605 skills in total: 1593 verbatim copies of upstream skills (unmodified, under their original licenses) and 12 original guide skills (clearly labelled as guides in the file itself).
+2023 skills in total: 2010 verbatim copies of upstream skills (unmodified, under their original licenses) and 13 original guide skills (clearly labelled as guides in the file itself).
 
 Status key: **verbatim** — copied from the source byte-for-byte, unmodified; **guide** — an original guide to a project whose code was not vendored; it is not the original project's skill.
 
 Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTION.md`](./ATTRIBUTION.md) at the collection level; this catalog lists the source collection and license for every skill.
 
-## Presentations (990)
+## Presentations (991)
 
 | Skill | Source | License | Status |
 | --- | --- | --- | --- |
@@ -1000,8 +1000,9 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [writing-shape](skills/presentations/mattpocock/writing-shape/) | [mattpocock](https://github.com/mattpocock/skills) | MIT | verbatim |
 | [mck-ppt-design](skills/presentations/mck-ppt-design/mck-ppt-design/) | [mck-ppt-design](https://github.com/likaku/Mck-ppt-design-skill) | Apache-2.0 | verbatim |
 | [presentation-skill](skills/presentations/presentation-skill/presentation-skill/) | [presentation-skill](https://github.com/siril9/presentation-skill) | MIT | verbatim |
+| [humanizer](skills/presentations/humanizer/humanizer/) | [humanizer](https://github.com/blader/humanizer) | MIT | verbatim |
 
-## Video Media (25)
+## Video Media (41)
 
 | Skill | Source | License | Status |
 | --- | --- | --- | --- |
@@ -1030,8 +1031,24 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [video-search](skills/video-media/videodb/video-search/) | [videodb](https://github.com/video-db/skills) | MIT | verbatim |
 | [video-subtitles](skills/video-media/videodb/video-subtitles/) | [videodb](https://github.com/video-db/skills) | MIT | verbatim |
 | [videodb-videodb](skills/video-media/videodb/videodb-videodb/) | [videodb](https://github.com/video-db/skills) | MIT | verbatim |
+| [canopy-part-title](skills/video-media/hyperframes/canopy-part-title/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [code-slice-hero](skills/video-media/hyperframes/code-slice-hero/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [cuboid-carousel](skills/video-media/hyperframes/cuboid-carousel/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [figma](skills/video-media/hyperframes/figma/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [frost-sequence-camera-orbit](skills/video-media/hyperframes/frost-sequence-camera-orbit/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [glass-shard-title](skills/video-media/hyperframes/glass-shard-title/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [hyperframes](skills/video-media/hyperframes/hyperframes/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [hyperframes-cli](skills/video-media/hyperframes/hyperframes-cli/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [hyperframes-registry](skills/video-media/hyperframes/hyperframes-registry/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [media-use](skills/video-media/hyperframes/media-use/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [orbit-card](skills/video-media/hyperframes/orbit-card/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [remotion-to-hyperframes](skills/video-media/hyperframes/remotion-to-hyperframes/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [reverse-any-video](skills/video-media/hyperframes/reverse-any-video/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [slideshow](skills/video-media/hyperframes/slideshow/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [style-sampling](skills/video-media/hyperframes/style-sampling/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
+| [wireframe-portal-title](skills/video-media/hyperframes/wireframe-portal-title/) | [hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | verbatim |
 
-## Deep Research (19)
+## Deep Research (21)
 
 | Skill | Source | License | Status |
 | --- | --- | --- | --- |
@@ -1054,8 +1071,10 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [deep-research-deer-flow](skills/deep-research/deer-flow/deep-research-deer-flow/) | [deer-flow](https://github.com/bytedance/deer-flow) | MIT | verbatim |
 | [deer-flow-guide](skills/deep-research/deer-flow/deer-flow-guide/) | [deer-flow](https://github.com/bytedance/deer-flow) | MIT | guide |
 | [open-deep-research](skills/deep-research/open-deep-research/open-deep-research/) | [open-deep-research](https://github.com/nickscamara/open-deep-research) | Apache-2.0 | guide |
+| [agent-reach](skills/deep-research/agent-reach/agent-reach/) | [agent-reach](https://github.com/Panniantong/Agent-Reach) | MIT | verbatim |
+| [last30days](skills/deep-research/last30days/last30days/) | [last30days](https://github.com/mvanhorn/last30days-skill) | MIT | verbatim |
 
-## Web Ui Ux (10)
+## Web Ui Ux (33)
 
 | Skill | Source | License | Status |
 | --- | --- | --- | --- |
@@ -1069,8 +1088,31 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [slides](skills/web-ui-ux/ui-ux-pro-max/slides/) | [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | verbatim |
 | [ui-styling](skills/web-ui-ux/ui-ux-pro-max/ui-styling/) | [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | verbatim |
 | [ui-ux-pro-max](skills/web-ui-ux/ui-ux-pro-max/ui-ux-pro-max/) | [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | verbatim |
+| [diagram-design](skills/web-ui-ux/diagram-design/diagram-design/) | [diagram-design](https://github.com/cathrynlavery/diagram-design) | MIT | verbatim |
+| [animate](skills/web-ui-ux/emilkowalski/animate/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [animate-expo](skills/web-ui-ux/emilkowalski/animate-expo/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [animation-performance](skills/web-ui-ux/emilkowalski/animation-performance/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [animation-vocabulary](skills/web-ui-ux/emilkowalski/animation-vocabulary/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [apple-design](skills/web-ui-ux/emilkowalski/apple-design/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [ask-sonner](skills/web-ui-ux/emilkowalski/ask-sonner/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [break-ui](skills/web-ui-ux/emilkowalski/break-ui/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [choreograph](skills/web-ui-ux/emilkowalski/choreograph/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [emil-design-eng](skills/web-ui-ux/emilkowalski/emil-design-eng/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [find-animation-opportunities](skills/web-ui-ux/emilkowalski/find-animation-opportunities/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [gestures](skills/web-ui-ux/emilkowalski/gestures/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [improve-animations](skills/web-ui-ux/emilkowalski/improve-animations/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [learn-taste](skills/web-ui-ux/emilkowalski/learn-taste/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [mobile-native](skills/web-ui-ux/emilkowalski/mobile-native/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [pick-ui-library](skills/web-ui-ux/emilkowalski/pick-ui-library/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [prototype](skills/web-ui-ux/emilkowalski/prototype/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [remove-animations](skills/web-ui-ux/emilkowalski/remove-animations/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [review-animations](skills/web-ui-ux/emilkowalski/review-animations/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [write-swift](skills/web-ui-ux/emilkowalski/write-swift/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [hallmark](skills/web-ui-ux/hallmark/hallmark/) | [hallmark](https://github.com/Nutlope/hallmark) | MIT | verbatim |
+| [impeccable](skills/web-ui-ux/impeccable/impeccable/) | [impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 | verbatim |
+| [design-taste-frontend](skills/web-ui-ux/taste-skill/taste-skill/) | [taste-skill](https://github.com/Leonxlnx/taste-skill) | MIT | verbatim |
 
-## Coding (542)
+## Coding (664)
 
 | Skill | Source | License | Status |
 | --- | --- | --- | --- |
@@ -1616,16 +1658,139 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [rea-guide](skills/coding/rea/rea-guide/) | [rea](https://github.com/morluto/rea) | MIT | guide |
 | [rea-tool-design](skills/coding/rea/rea-tool-design/) | [rea](https://github.com/morluto/rea) | MIT | verbatim |
 | [reverse-engineer-anything](skills/coding/rea/reverse-engineer-anything/) | [rea](https://github.com/morluto/rea) | MIT | verbatim |
+| [archify](skills/coding/archify/archify/) | [archify](https://github.com/tt-a1i/archify) | Apache-2.0 | verbatim |
+| [archify-review](skills/coding/archify/archify-review/) | [archify](https://github.com/tt-a1i/archify) | Apache-2.0 | verbatim |
+| [archify-tuning](skills/coding/archify/archify-tuning/) | [archify](https://github.com/tt-a1i/archify) | Apache-2.0 | verbatim |
+| [simplify-codebase](skills/coding/archify/simplify-codebase/) | [archify](https://github.com/tt-a1i/archify) | Apache-2.0 | verbatim |
+| [test-value](skills/coding/archify/test-value/) | [archify](https://github.com/tt-a1i/archify) | Apache-2.0 | verbatim |
+| [cavecrew](skills/coding/caveman/cavecrew/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [caveman](skills/coding/caveman/caveman/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [caveman-commit](skills/coding/caveman/caveman-commit/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [caveman-compress](skills/coding/caveman/caveman-compress/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [caveman-discover](skills/coding/caveman/caveman-discover/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [caveman-evidence-review](skills/coding/caveman/caveman-evidence-review/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [caveman-explore](skills/coding/caveman/caveman-explore/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [caveman-help](skills/coding/caveman/caveman-help/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [caveman-learn](skills/coding/caveman/caveman-learn/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [caveman-manage](skills/coding/caveman/caveman-manage/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [caveman-optimize](skills/coding/caveman/caveman-optimize/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [caveman-review](skills/coding/caveman/caveman-review/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [caveman-setup](skills/coding/caveman/caveman-setup/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [caveman-stats](skills/coding/caveman/caveman-stats/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [investigate-first](skills/coding/caveman/investigate-first/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [lean-build](skills/coding/caveman/lean-build/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [megacave](skills/coding/caveman/megacave/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [migration](skills/coding/caveman/migration/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [safe-refactor](skills/coding/caveman/safe-refactor/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [surgical-patch](skills/coding/caveman/surgical-patch/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [ultracave](skills/coding/caveman/ultracave/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [verify-and-stop](skills/coding/caveman/verify-and-stop/) | [caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 | verbatim |
+| [graphify-guide](skills/coding/graphify/graphify-guide/) | [graphify](https://github.com/Graphify-Labs/graphify) | Apache-2.0 | guide |
+| [autoplan](skills/coding/gstack/autoplan/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [benchmark](skills/coding/gstack/benchmark/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [benchmark-models](skills/coding/gstack/benchmark-models/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [browse](skills/coding/gstack/browse/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [canary](skills/coding/gstack/canary/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [captain](skills/coding/gstack/captain/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [careful](skills/coding/gstack/careful/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [codex](skills/coding/gstack/codex/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [open-gstack-browser](skills/coding/gstack/connect-chrome/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [context-restore](skills/coding/gstack/context-restore/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [context-save](skills/coding/gstack/context-save/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [cso](skills/coding/gstack/cso/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [design-consultation](skills/coding/gstack/design-consultation/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [design-html](skills/coding/gstack/design-html/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [design-motion](skills/coding/gstack/design-motion/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [design-review](skills/coding/gstack/design-review/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [design-shotgun](skills/coding/gstack/design-shotgun/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [deslop-shared-libs](skills/coding/gstack/deslop-shared-libs/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [devex-review](skills/coding/gstack/devex-review/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [diagram](skills/coding/gstack/diagram/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [document-generate](skills/coding/gstack/document-generate/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [document-release](skills/coding/gstack/document-release/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [eval-plan](skills/coding/gstack/eval-plan/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [freeze](skills/coding/gstack/freeze/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [gstack](skills/coding/gstack/gstack/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [gstack-upgrade](skills/coding/gstack/gstack-upgrade/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [guard](skills/coding/gstack/guard/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [health](skills/coding/gstack/health/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [ios-clean](skills/coding/gstack/ios-clean/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [ios-design-review](skills/coding/gstack/ios-design-review/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [ios-fix](skills/coding/gstack/ios-fix/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [ios-qa](skills/coding/gstack/ios-qa/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [ios-sync](skills/coding/gstack/ios-sync/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [land-and-deploy](skills/coding/gstack/land-and-deploy/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [landing-report](skills/coding/gstack/landing-report/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [learn](skills/coding/gstack/learn/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [make-pdf](skills/coding/gstack/make-pdf/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [modernize](skills/coding/gstack/modernize/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [office-hours](skills/coding/gstack/office-hours/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [pair-agent](skills/coding/gstack/pair-agent/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [plan-ceo-review](skills/coding/gstack/plan-ceo-review/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [plan-design-review](skills/coding/gstack/plan-design-review/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [plan-devex-review](skills/coding/gstack/plan-devex-review/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [plan-eng-review](skills/coding/gstack/plan-eng-review/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [plan-tune](skills/coding/gstack/plan-tune/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [qa](skills/coding/gstack/qa/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [qa-only](skills/coding/gstack/qa-only/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [retro](skills/coding/gstack/retro/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [review](skills/coding/gstack/review/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [runaway-stopper](skills/coding/gstack/runaway-stopper/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [scrape](skills/coding/gstack/scrape/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [setup-browser-cookies](skills/coding/gstack/setup-browser-cookies/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [setup-deploy](skills/coding/gstack/setup-deploy/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [setup-gbrain](skills/coding/gstack/setup-gbrain/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [ship](skills/coding/gstack/ship/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [skillify](skills/coding/gstack/skillify/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [spec](skills/coding/gstack/spec/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [sync-gbrain](skills/coding/gstack/sync-gbrain/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [test-audit](skills/coding/gstack/test-audit/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [ubicloud](skills/coding/gstack/ubicloud/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [unfreeze](skills/coding/gstack/unfreeze/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [verify](skills/coding/gstack/verify/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [write-skill](skills/coding/gstack/write-skill/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [ponytail](skills/coding/ponytail/ponytail/) | [ponytail](https://github.com/DietrichGebert/ponytail) | MIT | verbatim |
+| [ponytail-audit](skills/coding/ponytail/ponytail-audit/) | [ponytail](https://github.com/DietrichGebert/ponytail) | MIT | verbatim |
+| [ponytail-debt](skills/coding/ponytail/ponytail-debt/) | [ponytail](https://github.com/DietrichGebert/ponytail) | MIT | verbatim |
+| [ponytail-gain](skills/coding/ponytail/ponytail-gain/) | [ponytail](https://github.com/DietrichGebert/ponytail) | MIT | verbatim |
+| [ponytail-help](skills/coding/ponytail/ponytail-help/) | [ponytail](https://github.com/DietrichGebert/ponytail) | MIT | verbatim |
+| [ponytail-review](skills/coding/ponytail/ponytail-review/) | [ponytail](https://github.com/DietrichGebert/ponytail) | MIT | verbatim |
+| [security-audit](skills/coding/security-audit/security-audit/) | [security-audit](https://github.com/cloudflare/security-audit-skill) | MIT | verbatim |
+| [brainstorming](skills/coding/superpowers/brainstorming/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [diagnosing-superpowers](skills/coding/superpowers/diagnosing-superpowers/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [dispatching-parallel-agents](skills/coding/superpowers/dispatching-parallel-agents/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [executing-plans](skills/coding/superpowers/executing-plans/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [finishing-a-development-branch](skills/coding/superpowers/finishing-a-development-branch/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [receiving-code-review](skills/coding/superpowers/receiving-code-review/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [requesting-code-review](skills/coding/superpowers/requesting-code-review/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [subagent-driven-development](skills/coding/superpowers/subagent-driven-development/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [systematic-debugging](skills/coding/superpowers/systematic-debugging/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [test-driven-development](skills/coding/superpowers/test-driven-development/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [using-git-worktrees](skills/coding/superpowers/using-git-worktrees/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [using-superpowers](skills/coding/superpowers/using-superpowers/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [verification-before-completion](skills/coding/superpowers/verification-before-completion/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [writing-plans](skills/coding/superpowers/writing-plans/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [writing-skills](skills/coding/superpowers/writing-skills/) | [superpowers](https://github.com/obra/superpowers) | MIT | verbatim |
+| [understand](skills/coding/understand-anything/understand/) | [understand-anything](https://github.com/Egonex-AI/Understand-Anything) | MIT | verbatim |
+| [understand-chat](skills/coding/understand-anything/understand-chat/) | [understand-anything](https://github.com/Egonex-AI/Understand-Anything) | MIT | verbatim |
+| [understand-dashboard](skills/coding/understand-anything/understand-dashboard/) | [understand-anything](https://github.com/Egonex-AI/Understand-Anything) | MIT | verbatim |
+| [understand-diff](skills/coding/understand-anything/understand-diff/) | [understand-anything](https://github.com/Egonex-AI/Understand-Anything) | MIT | verbatim |
+| [understand-domain](skills/coding/understand-anything/understand-domain/) | [understand-anything](https://github.com/Egonex-AI/Understand-Anything) | MIT | verbatim |
+| [understand-explain](skills/coding/understand-anything/understand-explain/) | [understand-anything](https://github.com/Egonex-AI/Understand-Anything) | MIT | verbatim |
+| [understand-figma](skills/coding/understand-anything/understand-figma/) | [understand-anything](https://github.com/Egonex-AI/Understand-Anything) | MIT | verbatim |
+| [understand-knowledge](skills/coding/understand-anything/understand-knowledge/) | [understand-anything](https://github.com/Egonex-AI/Understand-Anything) | MIT | verbatim |
+| [understand-onboard](skills/coding/understand-anything/understand-onboard/) | [understand-anything](https://github.com/Egonex-AI/Understand-Anything) | MIT | verbatim |
 
-## Agents Memory (3)
+## Agents Memory (4)
 
 | Skill | Source | License | Status |
 | --- | --- | --- | --- |
 | [ai-agent-projects](skills/agents-memory/500-ai-agents-projects/ai-agent-projects/) | [500-ai-agents-projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | MIT | guide |
 | [billion-context-guide](skills/agents-memory/billion-context/billion-context-guide/) | [billion-context](https://github.com/ranxianglei/billion-context) | MIT | guide |
 | [suparagent-guide](skills/agents-memory/suparagent/suparagent-guide/) | [suparagent](https://github.com/Anil-matcha/suparagent) | Apache-2.0 | guide |
+| [i-have-adhd](skills/agents-memory/i-have-adhd/i-have-adhd/) | [i-have-adhd](https://github.com/ayghri/i-have-adhd) | MIT | verbatim |
 
-## Tools (16)
+## Tools (39)
 
 | Skill | Source | License | Status |
 | --- | --- | --- | --- |
@@ -1645,3 +1810,269 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [prose](skills/tools/topcoat/prose/) | [topcoat](https://github.com/tokio-rs/topcoat) | MIT | verbatim |
 | [style](skills/tools/topcoat/style/) | [topcoat](https://github.com/tokio-rs/topcoat) | MIT | verbatim |
 | [topcoat-guide](skills/tools/topcoat/topcoat-guide/) | [topcoat](https://github.com/tokio-rs/topcoat) | MIT | guide |
+| [agent-browser](skills/tools/agent-browser/agent-browser/) | [agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | verbatim |
+| [agentcore](skills/tools/agent-browser/agentcore/) | [agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | verbatim |
+| [core](skills/tools/agent-browser/core/) | [agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | verbatim |
+| [derive-client](skills/tools/agent-browser/derive-client/) | [agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | verbatim |
+| [dogfood](skills/tools/agent-browser/dogfood/) | [agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | verbatim |
+| [electron](skills/tools/agent-browser/electron/) | [agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | verbatim |
+| [modern-web-guidance](skills/tools/agent-browser/modern-web-guidance/) | [agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | verbatim |
+| [slack](skills/tools/agent-browser/slack/) | [agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | verbatim |
+| [technical-writer](skills/tools/agent-browser/technical-writer/) | [agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | verbatim |
+| [vercel](skills/tools/agent-browser/vercel/) | [agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | verbatim |
+| [vercel-sandbox](skills/tools/agent-browser/vercel-sandbox/) | [agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | verbatim |
+| [webmcp-gen](skills/tools/agent-browser/webmcp-gen/) | [agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | verbatim |
+| [herdr](skills/tools/herdr/herdr/) | [herdr](https://github.com/herdrdev/herdr) | Apache-2.0 | verbatim |
+| [herdr-pre-release-audit](skills/tools/herdr/herdr-pre-release-audit/) | [herdr](https://github.com/herdrdev/herdr) | Apache-2.0 | verbatim |
+| [herdr-throwaway-repro](skills/tools/herdr/herdr-throwaway-repro/) | [herdr](https://github.com/herdrdev/herdr) | Apache-2.0 | verbatim |
+| [triage](skills/tools/herdr/triage/) | [herdr](https://github.com/herdrdev/herdr) | Apache-2.0 | verbatim |
+| [defuddle](skills/tools/obsidian-skills/defuddle/) | [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | MIT | verbatim |
+| [json-canvas](skills/tools/obsidian-skills/json-canvas/) | [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | MIT | verbatim |
+| [knap](skills/tools/obsidian-skills/knap/) | [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | MIT | verbatim |
+| [obsidian-bases](skills/tools/obsidian-skills/obsidian-bases/) | [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | MIT | verbatim |
+| [obsidian-cli](skills/tools/obsidian-skills/obsidian-cli/) | [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | MIT | verbatim |
+| [obsidian-headless](skills/tools/obsidian-skills/obsidian-headless/) | [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | MIT | verbatim |
+| [obsidian-markdown](skills/tools/obsidian-skills/obsidian-markdown/) | [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | MIT | verbatim |
+
+
+## Marketing (53)
+
+
+| Skill | Source | License | Status |
+| --- | --- | --- | --- |
+| [ab-testing](skills/marketing/marketingskills/ab-testing/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [ad-creative](skills/marketing/marketingskills/ad-creative/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [ads](skills/marketing/marketingskills/ads/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [ai-seo](skills/marketing/marketingskills/ai-seo/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [analytics](skills/marketing/marketingskills/analytics/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [aso](skills/marketing/marketingskills/aso/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [attribution](skills/marketing/marketingskills/attribution/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [churn-prevention](skills/marketing/marketingskills/churn-prevention/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [co-marketing](skills/marketing/marketingskills/co-marketing/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [cold-email](skills/marketing/marketingskills/cold-email/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [community-marketing](skills/marketing/marketingskills/community-marketing/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [competitor-profiling](skills/marketing/marketingskills/competitor-profiling/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [competitors](skills/marketing/marketingskills/competitors/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [content-strategy](skills/marketing/marketingskills/content-strategy/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [conversion-tracking](skills/marketing/marketingskills/conversion-tracking/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [copy-editing](skills/marketing/marketingskills/copy-editing/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [copywriting](skills/marketing/marketingskills/copywriting/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [cro](skills/marketing/marketingskills/cro/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [customer-research](skills/marketing/marketingskills/customer-research/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [directory-submissions](skills/marketing/marketingskills/directory-submissions/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [emails](skills/marketing/marketingskills/emails/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [events](skills/marketing/marketingskills/events/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [free-tools](skills/marketing/marketingskills/free-tools/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [image](skills/marketing/marketingskills/image/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [influencer-marketing](skills/marketing/marketingskills/influencer-marketing/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [launch](skills/marketing/marketingskills/launch/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [lead-magnets](skills/marketing/marketingskills/lead-magnets/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [link-building](skills/marketing/marketingskills/link-building/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [marketing-council](skills/marketing/marketingskills/marketing-council/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [marketing-ideas](skills/marketing/marketingskills/marketing-ideas/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [marketing-loops](skills/marketing/marketingskills/marketing-loops/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [marketing-plan](skills/marketing/marketingskills/marketing-plan/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [marketing-psychology](skills/marketing/marketingskills/marketing-psychology/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [offers](skills/marketing/marketingskills/offers/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [onboarding](skills/marketing/marketingskills/onboarding/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [paywalls](skills/marketing/marketingskills/paywalls/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [popups](skills/marketing/marketingskills/popups/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [pricing](skills/marketing/marketingskills/pricing/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [product-marketing](skills/marketing/marketingskills/product-marketing/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [programmatic-seo](skills/marketing/marketingskills/programmatic-seo/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [prospecting](skills/marketing/marketingskills/prospecting/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [public-relations](skills/marketing/marketingskills/public-relations/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [referrals](skills/marketing/marketingskills/referrals/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [reverse-engineer-marketing](skills/marketing/marketingskills/reverse-engineer-marketing/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [revops](skills/marketing/marketingskills/revops/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [sales-enablement](skills/marketing/marketingskills/sales-enablement/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [schema](skills/marketing/marketingskills/schema/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [seo-audit](skills/marketing/marketingskills/seo-audit/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [signup](skills/marketing/marketingskills/signup/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [site-architecture](skills/marketing/marketingskills/site-architecture/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [sms](skills/marketing/marketingskills/sms/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [social](skills/marketing/marketingskills/social/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+| [video](skills/marketing/marketingskills/video/) | [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | verbatim |
+
+## Science (177)
+
+
+| Skill | Source | License | Status |
+| --- | --- | --- | --- |
+| [13c-metabolic-flux](skills/science/scientific-agent-skills/13c-metabolic-flux/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [adaptyv](skills/science/scientific-agent-skills/adaptyv/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [aeon](skills/science/scientific-agent-skills/aeon/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [alphagenome](skills/science/scientific-agent-skills/alphagenome/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [analytical-method-validation](skills/science/scientific-agent-skills/analytical-method-validation/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [anndata](skills/science/scientific-agent-skills/anndata/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [arbor](skills/science/scientific-agent-skills/arbor/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [arboreto](skills/science/scientific-agent-skills/arboreto/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [astropy](skills/science/scientific-agent-skills/astropy/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [autoskill](skills/science/scientific-agent-skills/autoskill/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [benchling-integration](skills/science/scientific-agent-skills/benchling-integration/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [bgpt-paper-search](skills/science/scientific-agent-skills/bgpt-paper-search/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [bids](skills/science/scientific-agent-skills/bids/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [biopython](skills/science/scientific-agent-skills/biopython/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [bioservices](skills/science/scientific-agent-skills/bioservices/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [bulk-rnaseq](skills/science/scientific-agent-skills/bulk-rnaseq/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [cantera](skills/science/scientific-agent-skills/cantera/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [cellprofiler](skills/science/scientific-agent-skills/cellprofiler/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [cellxgene-census](skills/science/scientific-agent-skills/cellxgene-census/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [cirq](skills/science/scientific-agent-skills/cirq/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [citation-management](skills/science/scientific-agent-skills/citation-management/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [clinical-decision-support](skills/science/scientific-agent-skills/clinical-decision-support/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [clinical-reports](skills/science/scientific-agent-skills/clinical-reports/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [cobrapy](skills/science/scientific-agent-skills/cobrapy/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [consciousness-council](skills/science/scientific-agent-skills/consciousness-council/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [dask](skills/science/scientific-agent-skills/dask/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [database-lookup](skills/science/scientific-agent-skills/database-lookup/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [datalad](skills/science/scientific-agent-skills/datalad/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [datamol](skills/science/scientific-agent-skills/datamol/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [deepchem](skills/science/scientific-agent-skills/deepchem/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [deepspot-m](skills/science/scientific-agent-skills/deepspot-m/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [deeptools](skills/science/scientific-agent-skills/deeptools/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [depmap](skills/science/scientific-agent-skills/depmap/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [dhdna-profiler](skills/science/scientific-agent-skills/dhdna-profiler/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [diffdock](skills/science/scientific-agent-skills/diffdock/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [dnanexus-integration](skills/science/scientific-agent-skills/dnanexus-integration/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [esm](skills/science/scientific-agent-skills/esm/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [etetoolkit](skills/science/scientific-agent-skills/etetoolkit/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [exa-search](skills/science/scientific-agent-skills/exa-search/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [experimental-design](skills/science/scientific-agent-skills/experimental-design/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [exploratory-data-analysis](skills/science/scientific-agent-skills/exploratory-data-analysis/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [fictiv](skills/science/scientific-agent-skills/fictiv/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [flowio](skills/science/scientific-agent-skills/flowio/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [flowkit](skills/science/scientific-agent-skills/flowkit/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [fluidsim](skills/science/scientific-agent-skills/fluidsim/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [folklore-variant-evidence](skills/science/scientific-agent-skills/folklore-variant-evidence/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [generate-image](skills/science/scientific-agent-skills/generate-image/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [geniml](skills/science/scientific-agent-skills/geniml/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [genomic-coordinates](skills/science/scientific-agent-skills/genomic-coordinates/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [genomic-intelligence](skills/science/scientific-agent-skills/genomic-intelligence/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [geomaster](skills/science/scientific-agent-skills/geomaster/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [geopandas](skills/science/scientific-agent-skills/geopandas/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [get-available-resources](skills/science/scientific-agent-skills/get-available-resources/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [gget](skills/science/scientific-agent-skills/gget/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [ginkgo-cloud-lab](skills/science/scientific-agent-skills/ginkgo-cloud-lab/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [glycoengineering](skills/science/scientific-agent-skills/glycoengineering/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [gtars](skills/science/scientific-agent-skills/gtars/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [histolab](skills/science/scientific-agent-skills/histolab/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [hugging-science](skills/science/scientific-agent-skills/hugging-science/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [hypogenic](skills/science/scientific-agent-skills/hypogenic/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [hypothesis-generation](skills/science/scientific-agent-skills/hypothesis-generation/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [imaging-data-commons](skills/science/scientific-agent-skills/imaging-data-commons/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [infographics](skills/science/scientific-agent-skills/infographics/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [iso-standards-readiness](skills/science/scientific-agent-skills/iso-standards-readiness/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [lab-hardware-cad](skills/science/scientific-agent-skills/lab-hardware-cad/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [labarchive-integration](skills/science/scientific-agent-skills/labarchive-integration/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [lamindb](skills/science/scientific-agent-skills/lamindb/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [latchbio-integration](skills/science/scientific-agent-skills/latchbio-integration/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [latex-posters](skills/science/scientific-agent-skills/latex-posters/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [liteparse](skills/science/scientific-agent-skills/liteparse/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [literature-review](skills/science/scientific-agent-skills/literature-review/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [mageck](skills/science/scientific-agent-skills/mageck/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [marine-carbonate-chemistry](skills/science/scientific-agent-skills/marine-carbonate-chemistry/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [markdown-mermaid-writing](skills/science/scientific-agent-skills/markdown-mermaid-writing/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [market-research-reports](skills/science/scientific-agent-skills/market-research-reports/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [markitdown](skills/science/scientific-agent-skills/markitdown/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [matchms](skills/science/scientific-agent-skills/matchms/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [matlab](skills/science/scientific-agent-skills/matlab/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [matplotlib](skills/science/scientific-agent-skills/matplotlib/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [medchem](skills/science/scientific-agent-skills/medchem/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [modal](skills/science/scientific-agent-skills/modal/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [molecular-dynamics](skills/science/scientific-agent-skills/molecular-dynamics/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [molfeat](skills/science/scientific-agent-skills/molfeat/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [ncats-arax](skills/science/scientific-agent-skills/ncats-arax/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [networkx](skills/science/scientific-agent-skills/networkx/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [neurokit2](skills/science/scientific-agent-skills/neurokit2/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [neuropixels-analysis](skills/science/scientific-agent-skills/neuropixels-analysis/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [nextflow](skills/science/scientific-agent-skills/nextflow/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [nmrglue](skills/science/scientific-agent-skills/nmrglue/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [nwb-conversion](skills/science/scientific-agent-skills/nwb-conversion/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [omero-integration](skills/science/scientific-agent-skills/omero-integration/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [onekgpd](skills/science/scientific-agent-skills/onekgpd/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [ontology-term-resolution](skills/science/scientific-agent-skills/ontology-term-resolution/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [open-notebook](skills/science/scientific-agent-skills/open-notebook/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [openpiv](skills/science/scientific-agent-skills/openpiv/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [opentrons-integration](skills/science/scientific-agent-skills/opentrons-integration/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [optimize-for-gpu](skills/science/scientific-agent-skills/optimize-for-gpu/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pacsomatic](skills/science/scientific-agent-skills/pacsomatic/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [paper-lookup](skills/science/scientific-agent-skills/paper-lookup/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [paperclip](skills/science/scientific-agent-skills/paperclip/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [paperzilla](skills/science/scientific-agent-skills/paperzilla/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [parallel-web](skills/science/scientific-agent-skills/parallel-web/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pathml](skills/science/scientific-agent-skills/pathml/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pathogen-variant-surveillance](skills/science/scientific-agent-skills/pathogen-variant-surveillance/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pathway-enrichment](skills/science/scientific-agent-skills/pathway-enrichment/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [peer-review](skills/science/scientific-agent-skills/peer-review/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pennylane](skills/science/scientific-agent-skills/pennylane/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [phylogenetics](skills/science/scientific-agent-skills/phylogenetics/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pi-agent](skills/science/scientific-agent-skills/pi-agent/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pkpd-modeling](skills/science/scientific-agent-skills/pkpd-modeling/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [polars](skills/science/scientific-agent-skills/polars/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [polars-bio](skills/science/scientific-agent-skills/polars-bio/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pptx-posters](skills/science/scientific-agent-skills/pptx-posters/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [primekg](skills/science/scientific-agent-skills/primekg/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [primer-design](skills/science/scientific-agent-skills/primer-design/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [protocolsio-integration](skills/science/scientific-agent-skills/protocolsio-integration/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pufferlib](skills/science/scientific-agent-skills/pufferlib/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pybamm](skills/science/scientific-agent-skills/pybamm/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pycalphad](skills/science/scientific-agent-skills/pycalphad/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pydeseq2](skills/science/scientific-agent-skills/pydeseq2/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pydicom](skills/science/scientific-agent-skills/pydicom/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pyhealth](skills/science/scientific-agent-skills/pyhealth/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pylabrobot](skills/science/scientific-agent-skills/pylabrobot/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pymatgen](skills/science/scientific-agent-skills/pymatgen/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pymc](skills/science/scientific-agent-skills/pymc/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pymoo](skills/science/scientific-agent-skills/pymoo/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pyopenms](skills/science/scientific-agent-skills/pyopenms/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pysam](skills/science/scientific-agent-skills/pysam/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pytdc](skills/science/scientific-agent-skills/pytdc/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pytorch-lightning](skills/science/scientific-agent-skills/pytorch-lightning/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [pyzotero](skills/science/scientific-agent-skills/pyzotero/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [qiime2-amplicon](skills/science/scientific-agent-skills/qiime2-amplicon/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [qiskit](skills/science/scientific-agent-skills/qiskit/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [qutip](skills/science/scientific-agent-skills/qutip/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [rdkit](skills/science/scientific-agent-skills/rdkit/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [relion](skills/science/scientific-agent-skills/relion/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [relsa-severity-assessment](skills/science/scientific-agent-skills/relsa-severity-assessment/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [research-grants](skills/science/scientific-agent-skills/research-grants/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [research-lookup](skills/science/scientific-agent-skills/research-lookup/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [rowan](skills/science/scientific-agent-skills/rowan/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [scanpy](skills/science/scientific-agent-skills/scanpy/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [scholar-evaluation](skills/science/scientific-agent-skills/scholar-evaluation/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [scientific-brainstorming](skills/science/scientific-agent-skills/scientific-brainstorming/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [scientific-critical-thinking](skills/science/scientific-agent-skills/scientific-critical-thinking/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [scientific-schematics](skills/science/scientific-agent-skills/scientific-schematics/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [scientific-slides](skills/science/scientific-agent-skills/scientific-slides/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [scientific-visualization](skills/science/scientific-agent-skills/scientific-visualization/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [scientific-writing](skills/science/scientific-agent-skills/scientific-writing/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [scikit-bio](skills/science/scientific-agent-skills/scikit-bio/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [scikit-learn](skills/science/scientific-agent-skills/scikit-learn/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [scikit-survival](skills/science/scientific-agent-skills/scikit-survival/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [scvelo](skills/science/scientific-agent-skills/scvelo/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [scvi-tools](skills/science/scientific-agent-skills/scvi-tools/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [seaborn](skills/science/scientific-agent-skills/seaborn/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [shap](skills/science/scientific-agent-skills/shap/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [simpy](skills/science/scientific-agent-skills/simpy/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [stable-baselines3](skills/science/scientific-agent-skills/stable-baselines3/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [statistical-analysis](skills/science/scientific-agent-skills/statistical-analysis/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [statistical-power](skills/science/scientific-agent-skills/statistical-power/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [statsmodels](skills/science/scientific-agent-skills/statsmodels/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [sympy](skills/science/scientific-agent-skills/sympy/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [tamarind](skills/science/scientific-agent-skills/tamarind/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [tellurium](skills/science/scientific-agent-skills/tellurium/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [tiledbvcf](skills/science/scientific-agent-skills/tiledbvcf/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [timesfm-forecasting](skills/science/scientific-agent-skills/timesfm-forecasting/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [torch-geometric](skills/science/scientific-agent-skills/torch-geometric/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [torchdrug](skills/science/scientific-agent-skills/torchdrug/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [transformers](skills/science/scientific-agent-skills/transformers/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [treatment-plans](skills/science/scientific-agent-skills/treatment-plans/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [umap-learn](skills/science/scientific-agent-skills/umap-learn/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [uncertainty-and-units](skills/science/scientific-agent-skills/uncertainty-and-units/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [usfiscaldata](skills/science/scientific-agent-skills/usfiscaldata/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [vaex](skills/science/scientific-agent-skills/vaex/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [venue-templates](skills/science/scientific-agent-skills/venue-templates/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [waypoint-bio](skills/science/scientific-agent-skills/waypoint-bio/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [what-if-oracle](skills/science/scientific-agent-skills/what-if-oracle/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
+| [zarr-python](skills/science/scientific-agent-skills/zarr-python/) | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | MIT | verbatim |
