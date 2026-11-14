@@ -1,4 +1,4 @@
-# Agent Skills All-in-One
+\# Agent Skills All-in-One
 
 <p align="center">
   <strong>2,023 ready-to-use agent skills from 56 open-source repos — in one place.</strong><br>
@@ -32,6 +32,7 @@
 ## Contents
 
 - [What is this?](#what-is-this)
+- [Preview](#preview)
 - [Categories](#categories)
 - [Quick start](#quick-start)
 - [Repo structure](#repo-structure)
@@ -51,6 +52,19 @@ Open **SKILLS.md**, find the workflow you need, copy that one folder into your a
 - ✅ **Licenses preserved.** Each folder keeps its original license. MIT covers only this collection's own files.
 
 > **About the large tools** — MuJoCo and REA are now vendored in full under `projects/mujoco/` and `projects/rea/` (their complete upstream code, not just their skills). Topcoat and the other large codebases still aren't vendored as code; they're included as clearly labelled guides that point you to the original project.
+
+## Preview
+
+A few examples of what these skills produce — the full media for each skill lives in its own folder.
+
+| | |
+|---|---|
+| <img src="skills/presentations/mck-ppt-design/mck-ppt-design/docs/img/hero.png" alt="McKinsey-style presentation" width="300"> | <img src="skills/video-media/lanshu-presenter-video/lanshu-create-ai-presenter-video/explainer/gallery/nine-styles-kv-cache.jpg" alt="AI presenter video styles" width="300"> |
+| **Presentations** — McKinsey-style decks | **Video & Media** — AI presenter video styles |
+| <img src="skills/deep-research/last30days/last30days/assets/dog-as-human.png" alt="Deep research example" width="300"> | <img src="skills/web-ui-ux/taste-skill/taste-skill/assets/scenes/_demo/photo-c391.jpg" alt="Taste skill design demo" width="300"> |
+| **Deep Research** — research example output | **Web UI / UX** — design demo photo |
+| <img src="projects/mujoco/doc/images/models/humanoid.gif" alt="MuJoCo humanoid simulation" width="300"> | <img src="projects/rea/assets/rea-plugin.png" alt="REA reverse engineering plugin" width="300"> |
+| **Tools** — MuJoCo humanoid simulation | **Coding** — REA reverse-engineering plugin |
 
 ## Categories
 
