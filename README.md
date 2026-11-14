@@ -26,7 +26,6 @@
 | **Categories** | **9** |
 | **Files verified identical** | **21,544** |
 | **Size** | 206 MB zipped · 453 MB unzipped |
-| **Duplicates skipped** | 153 exact duplicates |
 
 > *MIT covers only this collection's own files. Every skill inside keeps the license its author shipped — see [License](#license).
 
