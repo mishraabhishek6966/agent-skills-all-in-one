@@ -107,6 +107,7 @@ static bool GetSize(const mjModel* model, mjtGeom type, const mjtNum* size,
     case mjGEOM_HFIELD:
     case mjGEOM_FLEX:
     case mjGEOM_SKIN:
+    case mjGEOM_DISC:
     case mjGEOM_NONE:
     case mjGEOM_LABEL:
       return false;
@@ -140,6 +141,9 @@ static void SetGeomMesh(mjrfRenderable* renderable, ModelResources* model_objs,
       break;
     case mjGEOM_SKIN:
       mju_error("Skin meshes should be handled separately.");
+      break;
+    case mjGEOM_DISC:
+      mju_error("Disc meshes should be handled separately.");
       break;
     case mjGEOM_PLANE:
     case mjGEOM_SPHERE:
@@ -256,9 +260,10 @@ void ModelRenderables::Update(const mjData* data) {
 
   mjrfContext* ctx = model_resources_->GetContext();
   const mjModel* model = model_resources_->GetModel();
+  const float3 offset = ReadFloat3(vopts_.offset);
 
   for (int i = 0; i < model->ngeom; ++i) {
-    const float3 pos = ReadFloat3(data->geom_xpos, i);
+    const float3 pos = ReadFloat3(data->geom_xpos, i) + offset;
     const mat3f mat = ReadMat3(data->geom_xmat, i);
     mjrf_setRenderablePose(geoms_[i].get(), pos.v, mat.asArray());
 
@@ -280,6 +285,7 @@ void ModelRenderables::Update(const mjData* data) {
       pos = ReadFloat3(meshpos);
       mat = ReadMat3(meshmat);
     }
+    pos += offset;
     mjrf_setRenderablePose(sites_[i].get(), pos.v, mat.asArray());
 
     mjrfMaterial material = GetMaterial(mjOBJ_SITE, i, data);
@@ -297,6 +303,9 @@ void ModelRenderables::Update(const mjData* data) {
             mjrf_setRenderableMesh(flexes_[i][k].get(), mesh.get(),
                                    slices[k].elem_offset, slices[k].elem_count);
           }
+          // The mesh is built in simulation coordinates.
+          mjrf_setRenderablePose(flexes_[i][k].get(), offset.v,
+                                 mat3f().asArray());
           mjrfMaterial material =
               GetMaterial(mjOBJ_FLEX, i, data, slices[k].matid);
           mjrf_setRenderableMaterial(flexes_[i][k].get(), &material);
@@ -350,8 +359,10 @@ void ModelRenderables::Update(const mjData* data) {
           const int e = j + edgeadr;
           const int idx0 = model->flex_edge[2 * e];
           const int idx1 = model->flex_edge[2 * e + 1];
-          const float3 v0 = ReadFloat3(data->flexvert_xpos, vertadr + idx0);
-          const float3 v1 = ReadFloat3(data->flexvert_xpos, vertadr + idx1);
+          const float3 v0 =
+              ReadFloat3(data->flexvert_xpos, vertadr + idx0) + offset;
+          const float3 v1 =
+              ReadFloat3(data->flexvert_xpos, vertadr + idx1) + offset;
           const int k = edge_elem(j, idx0, idx1);
           if (is_box && k >= 0) {
             const float len = length(v1 - v0);
@@ -378,6 +389,8 @@ void ModelRenderables::Update(const mjData* data) {
     auto mesh = CreateSkinMesh(ctx, model, data, i);
     mjrf_setRenderableMesh(skins_[i].get(), mesh.get(), 0, 0);
     skin_meshes_[i] = std::move(mesh);
+    // The mesh is built in simulation coordinates.
+    mjrf_setRenderablePose(skins_[i].get(), offset.v, mat3f().asArray());
 
     mjrfMaterial material = GetMaterial(mjOBJ_SKIN, i, data);
     mjrf_setRenderableMaterial(skins_[i].get(), &material);
@@ -645,8 +658,9 @@ void ModelRenderables::UpdateSliderCranks(const mjData* data, int actuator_id) {
 
   const int crank_id = model->actuator_trnid[2 * actuator_id];
   const int slider_id = model->actuator_trnid[2 * actuator_id + 1];
-  const float3 crank_pos = ReadFloat3(data->site_xpos, crank_id);
-  const float3 slider_pos = ReadFloat3(data->site_xpos, slider_id);
+  const float3 offset = ReadFloat3(vopts_.offset);
+  const float3 crank_pos = ReadFloat3(data->site_xpos, crank_id) + offset;
+  const float3 slider_pos = ReadFloat3(data->site_xpos, slider_id) + offset;
 
   const float3 vec = crank_pos - slider_pos;
 
@@ -760,11 +774,12 @@ void ModelRenderables::UpdateSpatialTendons(const mjData* data, int tendon_id) {
     }
   }
 
+  const float3 offset = ReadFloat3(vopts_.offset);
   for (int i = 0; i < point_cache_.size(); i += 2) {
     mjrfRenderable* renderable = segments[i / 2].get();
     const float width = point_cache_[i].w;
-    const float3 p0 = point_cache_[i + 0].xyz;
-    const float3 p1 = point_cache_[i + 1].xyz;
+    const float3 p0 = point_cache_[i + 0].xyz + offset;
+    const float3 p1 = point_cache_[i + 1].xyz + offset;
     Connect(renderable, p0, p1, width);
     mjrf_setRenderableMaterial(renderable, &material);
   }
@@ -1024,12 +1039,12 @@ mjrfMaterial ModelRenderables::GetMaterial(mjtObj obj_type, int obj_index,
         }
       }
     } else {
-      // For cube maps, if `tex_uniform` is true, then scale the texture so that
-      // it covers a 1x1 area of world space rather than the area of the object.
+      // For cube maps, if `tex_uniform` is true, scale the uvs so projection
+      // uses physical proportions rather than unit object coordinates.
       if (tex_uniform) {
-        material.uv_scale[0] = 1.0f / (fsize[0] ? fsize[0] : 1.0f);
-        material.uv_scale[1] = 1.0f / (fsize[1] ? fsize[1] : 1.0f);
-        material.uv_scale[2] = 1.0f / (fsize[2] ? fsize[2] : 1.0f);
+        material.uv_scale[0] = fsize[0] ? fsize[0] : 1.0f;
+        material.uv_scale[1] = fsize[1] ? fsize[1] : 1.0f;
+        material.uv_scale[2] = fsize[2] ? fsize[2] : 1.0f;
       }
     }
   }

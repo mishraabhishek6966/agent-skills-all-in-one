@@ -1,16 +1,16 @@
-\# Agent Skills All-in-One
+# Agent Skills All-in-One
 
 <p align="center">
-  <strong>2,023 ready-to-use agent skills from 56 open-source repos — in one place.</strong><br>
+  <strong>2,041 ready-to-use agent skills from 56 open-source repos — in one place.</strong><br>
   Copy a skill into Claude Code, Codex, or any agent that reads <code>SKILL.md</code>, and it just works.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/skills-2023-blue" alt="2023 skills">
+  <img src="https://img.shields.io/badge/skills-2041-blue" alt="2041 skills">
   <img src="https://img.shields.io/badge/source%20repos-56-black" alt="56 source repos">
   <img src="https://img.shields.io/badge/license-MIT*-green" alt="MIT for the collection">
   <img src="https://img.shields.io/badge/verbatim-100%25%20unaltered-orange" alt="100% unaltered">
-  <img src="https://img.shields.io/badge/files-21%2C564-blue" alt="3,996 files">
+  <img src="https://img.shields.io/badge/files-22%2C463-blue" alt="22460 files">
 </p>
 
 <p align="center">
@@ -21,11 +21,11 @@
 
 | | |
 |---|---|
-| **Skills** | **2,023** |
+| **Skills** | **2,041** |
 | **Source repos combined** | **56** |
 | **Categories** | **9** |
-| **Files verified identical** | **21,544** |
-| **Size** | 206 MB zipped · 453 MB unzipped |
+| **Files verified identical** | **23,538** |
+| **Size** | 216 MB zipped · 440 MB unzipped |
 
 > *MIT covers only this collection's own files. Every skill inside keeps the license its author shipped — see [License](#license).
 
@@ -47,7 +47,7 @@ Every skill in this repo started life in a different GitHub project. Hunting acr
 
 Open **SKILLS.md**, find the workflow you need, copy that one folder into your agent — done. No build step, no conversion, no edits.
 
-- ✅ **Verbatim, always.** 21,544 files checked byte-for-byte against their sources.
+- ✅ **Verbatim, always.** 23,538 files checked byte-for-byte against their sources.
 - ✅ **Credit where it's due.** Every source is listed below and in **ATTRIBUTION.md**.
 - ✅ **Licenses preserved.** Each folder keeps its original license. MIT covers only this collection's own files.
 
@@ -70,12 +70,12 @@ A few examples of what these skills produce — the full media for each skill li
 
 | Category | Skills | What you can do with them |
 |---|---:|---|
-| 📊 **Presentations & Documents** | 991 | PowerPoint & McKinsey-style decks, Word, Excel, PDFs, frontend design, docs co-authoring — including official pptx / docx / xlsx / pdf skills |
-| 💻 **Coding, Thinking & Architecture** | 664 | TDD, code review, debugging, refactoring, system design & architecture. Python, TypeScript, React, Next.js, Django, Laravel, Rust, Go — plus Karpathy-style thinking and 481 Copilot-style skills |
+| 📊 **Presentations & Documents** | 1003 | PowerPoint & McKinsey-style decks, Word, Excel, PDFs, frontend design, docs co-authoring — including official pptx / docx / xlsx / pdf skills |
+| 💻 **Coding, Thinking & Architecture** | 667 | TDD, code review, debugging, refactoring, system design & architecture. Python, TypeScript, React, Next.js, Django, Laravel, Rust, Go — plus Karpathy-style thinking and 482 Copilot-style skills |
 | 🎬 **Video & Media** | 41 | Explainer videos, AI presenters & influencers, short-form video, Seedance 2 generation, editing and media workflows |
 | 🔎 **Deep Research** | 21 | Structured research, multi-step investigation, fact-checking and synthesis — including DeerFlow and open deep-research workflows |
 | 🛠️ **Tools** | 39 | MuJoCo physics, Topcoat (Rust), reverse engineering with REA, and other developer tooling guides |
-| 🎨 **Web UI / UX & Design** | 33 | Modern interfaces, design systems, scroll animation and polished web experiences |
+| 🎨 **Web UI / UX & Design** | 34 | Modern interfaces, design systems, scroll animation and polished web experiences |
 | 🤖 **Agents & Memory** | 4 | Multi-agent systems, very long context, and 500 AI agent project examples to learn from |
 | 📣 **Marketing** | 53 | CRO, copywriting, SEO, ads, analytics, launches, and growth |
 | 🔬 **Science** | 177 | Biology, chemistry, medicine, drug discovery, and scientific computing |
@@ -112,7 +112,7 @@ Works the same way for Codex and any other agent that reads `SKILL.md` — just 
 ### Push your own copy to GitHub
 
 ```bash
-git init && git add . && git commit -m "Agent Skills All-in-One: 2,023 skills from 56 repos"
+git init && git add . && git commit -m "Agent Skills All-in-One: 2,041 skills from 56 repos"
 git branch -M main
 git remote add origin https://github.com/<your-username>/agent-skills-all-in-one.git
 git push -u origin main
@@ -123,13 +123,13 @@ git push -u origin main
 ```
 agent-skills-all-in-one/
 ├── README.md          ← you are here
-├── SKILLS.md          ← searchable index of all 2,023 skills
+├── SKILLS.md          ← searchable index of all 2,041 skills
 ├── ATTRIBUTION.md     ← full credits for all 56 sources
 ├── INVENTORY.md       ← every file + its license
 ├── LICENSE            ← MIT, for this collection only
 ├── skills/
     ├── presentations/     991 skills
-    ├── coding/            664 skills
+    ├── coding/            667 skills
     ├── video-media/        41 skills
     ├── deep-research/      21 skills
     ├── tools/              39 skills
@@ -200,7 +200,7 @@ Every skill belongs to its original author. Go star the originals — they did t
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — Karpathy-style thinking skills
 - [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) — Thinking frameworks
 - [ersinkoc/project-architect](https://github.com/ersinkoc/project-architect) — Project architecture
-- [github/awesome-copilot](https://github.com/github/awesome-copilot) — 481 Copilot-style skills & prompts
+- [github/awesome-copilot](https://github.com/github/awesome-copilot) — 482 Copilot-style skills & prompts
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — Engineering agent skills
 - [morluto/rea](https://github.com/morluto/rea) — Reverse engineering anything — guide
 - [obra/superpowers](https://github.com/obra/superpowers) — Full engineering method: brainstorm, plan, TDD, review
@@ -246,7 +246,7 @@ Two sources had **no license found** (all rights reserved by default): Bomx's su
 
 Large codebases (Topcoat, Astryx, DeerFlow, Suparagent, billion-context, 500-AI-Agents-Projects, Open-Generative-AI, AI-Influencer-Generator, Open Deep Research, Seedance-2-Generator, and the other large skill collections) were **not vendored** — only their small skill definitions (where they exist) were copied verbatim, plus the 13 original guide skills that are clearly labelled as guides and link back to the upstream projects. The guides are not the original tools.
 
-**MuJoCo and REA are the exception, at the owner's request:** their complete upstream code is vendored in full under `projects/mujoco/` and `projects/rea/` (MuJoCo 2,434 files, REA 8,369 files, Apache-2.0 / MIT respectively, no file over 100 MB). Their skill folders in `skills/` are unchanged. REA's `projects/rea/licenses/` folder contains third-party license texts only — including GPL-3.0.txt and LGPL-2.0.txt as required notices for runtime dependencies (MinGW-w64 / GCC runtime, Ghidra, Frida) — not REA source code under GPL; no GPL-licensed source code was found in REA or MuJoCo.
+**MuJoCo and REA are the exception, at the owner's request:** their complete upstream code is vendored in full under `projects/mujoco/` and `projects/rea/` (MuJoCo 2,476 files, REA 9,708 files, Apache-2.0 / MIT respectively, no file over 100 MB). Their skill folders in `skills/` hold the usual verbatim skill copies. REA's `projects/rea/licenses/` folder contains third-party license texts only — including GPL-3.0.txt and LGPL-2.0.txt as required notices for runtime dependencies (MinGW-w64 / GCC runtime, Ghidra, Frida) — not REA source code under GPL; no GPL-licensed source code was found in REA or MuJoCo.
 
 No GPL/AGPL/LGPL content is included. Trademarks belong to their owners; this collection is independent and is not affiliated with, endorsed by, or sponsored by any upstream project.
 

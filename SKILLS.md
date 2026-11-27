@@ -1,12 +1,12 @@
 # Skills Catalog
 
-2023 skills in total: 2010 verbatim copies of upstream skills (unmodified, under their original licenses) and 13 original guide skills (clearly labelled as guides in the file itself).
+2041 skills in total: 2028 verbatim copies of upstream skills (unmodified, under their original licenses) and 13 original guide skills (clearly labelled as guides in the file itself).
 
 Status key: **verbatim** — copied from the source byte-for-byte, unmodified; **guide** — an original guide to a project whose code was not vendored; it is not the original project's skill.
 
 Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTION.md`](./ATTRIBUTION.md) at the collection level; this catalog lists the source collection and license for every skill.
 
-## Presentations (991)
+## Presentations (1003)
 
 | Skill | Source | License | Status |
 | --- | --- | --- | --- |
@@ -25,7 +25,6 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [pptx](skills/presentations/anthropics/pptx/) | [anthropics](https://github.com/anthropics/skills) | Apache-2.0 | verbatim |
 | [skill-creator](skills/presentations/anthropics/skill-creator/) | [anthropics](https://github.com/anthropics/skills) | Apache-2.0 | verbatim |
 | [slack-gif-creator](skills/presentations/anthropics/slack-gif-creator/) | [anthropics](https://github.com/anthropics/skills) | Apache-2.0 | verbatim |
-| [template-skill](skills/presentations/anthropics/template-skill/) | [anthropics](https://github.com/anthropics/skills) | Apache-2.0 | verbatim |
 | [theme-factory](skills/presentations/anthropics/theme-factory/) | [anthropics](https://github.com/anthropics/skills) | Apache-2.0 | verbatim |
 | [web-artifacts-builder](skills/presentations/anthropics/web-artifacts-builder/) | [anthropics](https://github.com/anthropics/skills) | Apache-2.0 | verbatim |
 | [webapp-testing](skills/presentations/anthropics/webapp-testing/) | [anthropics](https://github.com/anthropics/skills) | Apache-2.0 | verbatim |
@@ -147,9 +146,6 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [ck](skills/presentations/ecc/ck/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [ck-ecc](skills/presentations/ecc/ck-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [ck-ecc-ck](skills/presentations/ecc/ck-ecc-ck/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
-| [claude-devfleet](skills/presentations/ecc/claude-devfleet/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
-| [claude-devfleet-ecc](skills/presentations/ecc/claude-devfleet-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
-| [claude-devfleet-ecc-claude-devfleet](skills/presentations/ecc/claude-devfleet-ecc-claude-devfleet/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [click-path-audit](skills/presentations/ecc/click-path-audit/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [click-path-audit-ecc](skills/presentations/ecc/click-path-audit-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [click-path-audit-ecc-click-path-audit](skills/presentations/ecc/click-path-audit-ecc-click-path-audit/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -182,6 +178,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [compose-multiplatform-patterns-ecc](skills/presentations/ecc/compose-multiplatform-patterns-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [compose-multiplatform-patterns-ecc-compose-multiplatform-patterns](skills/presentations/ecc/compose-multiplatform-patterns-ecc-compose-multiplatform-patterns/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [config-gc](skills/presentations/ecc/config-gc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [config-health](skills/presentations/ecc/config-health/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [configure-ecc](skills/presentations/ecc/configure-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [configure-ecc-ecc](skills/presentations/ecc/configure-ecc-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [configure-ecc-ecc-configure-ecc](skills/presentations/ecc/configure-ecc-ecc-configure-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -287,6 +284,9 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [design-system-ecc](skills/presentations/ecc/design-system-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [design-system-ecc-design-system](skills/presentations/ecc/design-system-ecc-design-system/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [dev-team](skills/presentations/ecc/dev-team/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [devfleet](skills/presentations/ecc/devfleet/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [devfleet-ecc](skills/presentations/ecc/devfleet-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [devfleet-ecc-devfleet](skills/presentations/ecc/devfleet-ecc-devfleet/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [django-celery](skills/presentations/ecc/django-celery/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [django-celery-ecc](skills/presentations/ecc/django-celery-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [django-patterns](skills/presentations/ecc/django-patterns/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -332,6 +332,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [e2e-testing-ecc-4](skills/presentations/ecc/e2e-testing-ecc-4/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [e2e-testing-ecc-5](skills/presentations/ecc/e2e-testing-ecc-5/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [e2e-testing-ecc-e2e-testing](skills/presentations/ecc/e2e-testing-ecc-e2e-testing/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [ecc-contribution-review](skills/presentations/ecc/ecc-contribution-review/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [ecc-conventions](skills/presentations/ecc/ecc-conventions/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [ecc-council](skills/presentations/ecc/ecc-council/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [ecc-guide](skills/presentations/ecc/ecc-guide/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -418,6 +419,8 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [github-ops](skills/presentations/ecc/github-ops/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [github-ops-ecc](skills/presentations/ecc/github-ops-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [github-ops-ecc-github-ops](skills/presentations/ecc/github-ops-ecc-github-ops/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [godot-patterns](skills/presentations/ecc/godot-patterns/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [godot-testing](skills/presentations/ecc/godot-testing/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [golang-patterns](skills/presentations/ecc/golang-patterns/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [golang-patterns-ecc](skills/presentations/ecc/golang-patterns-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [golang-patterns-ecc-2](skills/presentations/ecc/golang-patterns-ecc-2/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -565,6 +568,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [lead-intelligence](skills/presentations/ecc/lead-intelligence/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [lead-intelligence-ecc](skills/presentations/ecc/lead-intelligence-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [lead-intelligence-ecc-lead-intelligence](skills/presentations/ecc/lead-intelligence-ecc-lead-intelligence/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [leanrea](skills/presentations/ecc/leanrea/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [liquid-glass-design](skills/presentations/ecc/liquid-glass-design/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [liquid-glass-design-ecc](skills/presentations/ecc/liquid-glass-design-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [liquid-glass-design-ecc-liquid-glass-design](skills/presentations/ecc/liquid-glass-design-ecc-liquid-glass-design/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -680,6 +684,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [plankton-code-quality](skills/presentations/ecc/plankton-code-quality/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [plankton-code-quality-ecc](skills/presentations/ecc/plankton-code-quality-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [plankton-code-quality-ecc-plankton-code-quality](skills/presentations/ecc/plankton-code-quality-ecc-plankton-code-quality/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [platform-factory](skills/presentations/ecc/platform-factory/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [postgres-patterns](skills/presentations/ecc/postgres-patterns/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [postgres-patterns-ecc](skills/presentations/ecc/postgres-patterns-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [postgres-patterns-ecc-2](skills/presentations/ecc/postgres-patterns-ecc-2/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -748,6 +753,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [quarkus-verification-ecc-2](skills/presentations/ecc/quarkus-verification-ecc-2/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [quarkus-verification-ecc-quarkus-verification](skills/presentations/ecc/quarkus-verification-ecc-quarkus-verification/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [rails-patterns](skills/presentations/ecc/rails-patterns/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [rails-security](skills/presentations/ecc/rails-security/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [ralphinho-rfc-pipeline](skills/presentations/ecc/ralphinho-rfc-pipeline/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [ralphinho-rfc-pipeline-ecc](skills/presentations/ecc/ralphinho-rfc-pipeline-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [ralphinho-rfc-pipeline-ecc-ralphinho-rfc-pipeline](skills/presentations/ecc/ralphinho-rfc-pipeline-ecc-ralphinho-rfc-pipeline/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -776,6 +782,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [returns-reverse-logistics](skills/presentations/ecc/returns-reverse-logistics/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [returns-reverse-logistics-ecc](skills/presentations/ecc/returns-reverse-logistics-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [returns-reverse-logistics-ecc-returns-reverse-logistics](skills/presentations/ecc/returns-reverse-logistics-ecc-returns-reverse-logistics/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [roundhouse-x402](skills/presentations/ecc/roundhouse-x402/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [rules-distill](skills/presentations/ecc/rules-distill/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [rules-distill-ecc](skills/presentations/ecc/rules-distill-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [rules-distill-ecc-rules-distill](skills/presentations/ecc/rules-distill-ecc-rules-distill/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -797,6 +804,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [santa-method](skills/presentations/ecc/santa-method/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [santa-method-ecc](skills/presentations/ecc/santa-method-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [santa-method-ecc-santa-method](skills/presentations/ecc/santa-method-ecc-santa-method/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [scientific-db-openalex-database](skills/presentations/ecc/scientific-db-openalex-database/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [scientific-db-pubmed-database](skills/presentations/ecc/scientific-db-pubmed-database/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [scientific-db-pubmed-database-ecc](skills/presentations/ecc/scientific-db-pubmed-database-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [scientific-db-uspto-database](skills/presentations/ecc/scientific-db-uspto-database/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -829,6 +837,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [seo](skills/presentations/ecc/seo/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [seo-ecc](skills/presentations/ecc/seo-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [seo-ecc-seo](skills/presentations/ecc/seo-ecc-seo/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [short-video-distribution](skills/presentations/ecc/short-video-distribution/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [skill-comply](skills/presentations/ecc/skill-comply/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [skill-comply-ecc](skills/presentations/ecc/skill-comply-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [skill-comply-ecc-skill-comply](skills/presentations/ecc/skill-comply-ecc-skill-comply/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -908,6 +917,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [terminal-ops](skills/presentations/ecc/terminal-ops/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [terminal-ops-ecc](skills/presentations/ecc/terminal-ops-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [terminal-ops-ecc-terminal-ops](skills/presentations/ecc/terminal-ops-ecc-terminal-ops/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [terraform-patterns](skills/presentations/ecc/terraform-patterns/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [test-collaboration](skills/presentations/ecc/test-collaboration/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [tinystruct-patterns](skills/presentations/ecc/tinystruct-patterns/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [tinystruct-patterns-ecc](skills/presentations/ecc/tinystruct-patterns-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -916,6 +926,8 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [token-budget-advisor-ecc-token-budget-advisor](skills/presentations/ecc/token-budget-advisor-ecc-token-budget-advisor/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [token-card](skills/presentations/ecc/token-card/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [typescript-patterns](skills/presentations/ecc/typescript-patterns/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [ui-canvas](skills/presentations/ecc/ui-canvas/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [ui-canvas-ecc](skills/presentations/ecc/ui-canvas-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [ui-demo](skills/presentations/ecc/ui-demo/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [ui-demo-ecc](skills/presentations/ecc/ui-demo-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [ui-demo-ecc-ui-demo](skills/presentations/ecc/ui-demo-ecc-ui-demo/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -950,6 +962,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [vite-patterns](skills/presentations/ecc/vite-patterns/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [vite-patterns-ecc](skills/presentations/ecc/vite-patterns-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [vue-patterns](skills/presentations/ecc/vue-patterns/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [web-perimeter-owasp-2025-audit](skills/presentations/ecc/web-perimeter-owasp-2025-audit/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [windows-desktop-e2e](skills/presentations/ecc/windows-desktop-e2e/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [windows-desktop-e2e-ecc](skills/presentations/ecc/windows-desktop-e2e-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [workspace-surface-audit](skills/presentations/ecc/workspace-surface-audit/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
@@ -959,6 +972,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [x-api-ecc](skills/presentations/ecc/x-api-ecc/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [x-api-ecc-2](skills/presentations/ecc/x-api-ecc-2/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [x-api-ecc-x-api](skills/presentations/ecc/x-api-ecc-x-api/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
+| [yoruba-localization-testing](skills/presentations/ecc/yoruba-localization-testing/) | [ecc](https://github.com/affaan-m/ECC) | MIT | verbatim |
 | [ask-matt](skills/presentations/mattpocock/ask-matt/) | [mattpocock](https://github.com/mattpocock/skills) | MIT | verbatim |
 | [chief-of-staff](skills/presentations/mattpocock/chief-of-staff/) | [mattpocock](https://github.com/mattpocock/skills) | MIT | verbatim |
 | [claude-handoff](skills/presentations/mattpocock/claude-handoff/) | [mattpocock](https://github.com/mattpocock/skills) | MIT | verbatim |
@@ -1074,7 +1088,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [agent-reach](skills/deep-research/agent-reach/agent-reach/) | [agent-reach](https://github.com/Panniantong/Agent-Reach) | MIT | verbatim |
 | [last30days](skills/deep-research/last30days/last30days/) | [last30days](https://github.com/mvanhorn/last30days-skill) | MIT | verbatim |
 
-## Web Ui Ux (33)
+## Web Ui Ux (34)
 
 | Skill | Source | License | Status |
 | --- | --- | --- | --- |
@@ -1094,6 +1108,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [animation-performance](skills/web-ui-ux/emilkowalski/animation-performance/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
 | [animation-vocabulary](skills/web-ui-ux/emilkowalski/animation-vocabulary/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
 | [apple-design](skills/web-ui-ux/emilkowalski/apple-design/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
+| [ask-emil](skills/web-ui-ux/emilkowalski/ask-emil/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
 | [ask-sonner](skills/web-ui-ux/emilkowalski/ask-sonner/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
 | [break-ui](skills/web-ui-ux/emilkowalski/break-ui/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
 | [choreograph](skills/web-ui-ux/emilkowalski/choreograph/) | [emilkowalski](https://github.com/emilkowalski/skills) | MIT | verbatim |
@@ -1112,10 +1127,11 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [impeccable](skills/web-ui-ux/impeccable/impeccable/) | [impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 | verbatim |
 | [design-taste-frontend](skills/web-ui-ux/taste-skill/taste-skill/) | [taste-skill](https://github.com/Leonxlnx/taste-skill) | MIT | verbatim |
 
-## Coding (664)
+## Coding (667)
 
 | Skill | Source | License | Status |
 | --- | --- | --- | --- |
+| [accessibility-engineering](skills/coding/agent-skills/accessibility-engineering/) | [agent-skills](https://github.com/addyosmani/agent-skills) | MIT | verbatim |
 | [api-and-interface-design](skills/coding/agent-skills/api-and-interface-design/) | [agent-skills](https://github.com/addyosmani/agent-skills) | MIT | verbatim |
 | [browser-testing-with-devtools](skills/coding/agent-skills/browser-testing-with-devtools/) | [agent-skills](https://github.com/addyosmani/agent-skills) | MIT | verbatim |
 | [ci-cd-and-automation](skills/coding/agent-skills/ci-cd-and-automation/) | [agent-skills](https://github.com/addyosmani/agent-skills) | MIT | verbatim |
@@ -1459,6 +1475,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [playwright-explore-website](skills/coding/awesome-copilot/playwright-explore-website/) | [awesome-copilot](https://github.com/github/awesome-copilot) | MIT | verbatim |
 | [playwright-generate-test](skills/coding/awesome-copilot/playwright-generate-test/) | [awesome-copilot](https://github.com/github/awesome-copilot) | MIT | verbatim |
 | [poka-yoke](skills/coding/awesome-copilot/poka-yoke/) | [awesome-copilot](https://github.com/github/awesome-copilot) | MIT | verbatim |
+| [polytype-middleware](skills/coding/awesome-copilot/polytype-middleware/) | [awesome-copilot](https://github.com/github/awesome-copilot) | MIT | verbatim |
 | [ponder](skills/coding/awesome-copilot/ponder/) | [awesome-copilot](https://github.com/github/awesome-copilot) | MIT | verbatim |
 | [postgresql-code-review](skills/coding/awesome-copilot/postgresql-code-review/) | [awesome-copilot](https://github.com/github/awesome-copilot) | MIT | verbatim |
 | [postgresql-optimization](skills/coding/awesome-copilot/postgresql-optimization/) | [awesome-copilot](https://github.com/github/awesome-copilot) | MIT | verbatim |
@@ -1659,6 +1676,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [rea-tool-design](skills/coding/rea/rea-tool-design/) | [rea](https://github.com/morluto/rea) | MIT | verbatim |
 | [reverse-engineer-anything](skills/coding/rea/reverse-engineer-anything/) | [rea](https://github.com/morluto/rea) | MIT | verbatim |
 | [archify](skills/coding/archify/archify/) | [archify](https://github.com/tt-a1i/archify) | Apache-2.0 | verbatim |
+| [archify-pr](skills/coding/archify/archify-pr/) | [archify](https://github.com/tt-a1i/archify) | Apache-2.0 | verbatim |
 | [archify-review](skills/coding/archify/archify-review/) | [archify](https://github.com/tt-a1i/archify) | Apache-2.0 | verbatim |
 | [archify-tuning](skills/coding/archify/archify-tuning/) | [archify](https://github.com/tt-a1i/archify) | Apache-2.0 | verbatim |
 | [simplify-codebase](skills/coding/archify/simplify-codebase/) | [archify](https://github.com/tt-a1i/archify) | Apache-2.0 | verbatim |
@@ -1747,7 +1765,7 @@ Per-skill attribution (source repository, owner, and license) is in [`ATTRIBUTIO
 | [test-audit](skills/coding/gstack/test-audit/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
 | [ubicloud](skills/coding/gstack/ubicloud/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
 | [unfreeze](skills/coding/gstack/unfreeze/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
-| [verify](skills/coding/gstack/verify/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
+| [build-check](skills/coding/gstack/build-check/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
 | [write-skill](skills/coding/gstack/write-skill/) | [gstack](https://github.com/garrytan/gstack) | MIT | verbatim |
 | [ponytail](skills/coding/ponytail/ponytail/) | [ponytail](https://github.com/DietrichGebert/ponytail) | MIT | verbatim |
 | [ponytail-audit](skills/coding/ponytail/ponytail-audit/) | [ponytail](https://github.com/DietrichGebert/ponytail) | MIT | verbatim |

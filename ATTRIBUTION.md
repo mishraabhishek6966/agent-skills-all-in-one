@@ -11,8 +11,8 @@ Every skill in this repository is either a verbatim copy of an upstream skill, o
 | [500-ai-agents-projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | ashishpatel26 | MIT | guide (1) | 1 |
 | [billion-context](https://github.com/ranxianglei/billion-context) | ranxianglei | MIT | guide (1) | 1 |
 | [suparagent](https://github.com/Anil-matcha/suparagent) | Anil-matcha | Apache-2.0 | guide (1) | 1 |
-| [agent-skills](https://github.com/addyosmani/agent-skills) | Addy Osmani | MIT | verbatim (25) | 25 |
-| [awesome-copilot](https://github.com/github/awesome-copilot) | GitHub, Inc. | MIT | verbatim (481) | 481 |
+| [agent-skills](https://github.com/addyosmani/agent-skills) | Addy Osmani | MIT | verbatim (26) | 26 |
+| [awesome-copilot](https://github.com/github/awesome-copilot) | GitHub, Inc. | MIT | verbatim (482) | 482 |
 | [cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) | TJ Boudreaux | MIT | verbatim (28) | 28 |
 | [karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | multica-ai | MIT (declared in upstream README; no LICENSE file shipped) | verbatim (1) | 1 |
 | [project-architect](https://github.com/ersinkoc/project-architect) | ersin | MIT | verbatim (1) | 1 |
@@ -21,8 +21,8 @@ Every skill in this repository is either a verbatim copy of an upstream skill, o
 | [deep-research-skills](https://github.com/Weizhena/Deep-Research-skills) | Lan Zheng | MIT | verbatim (15) | 15 |
 | [deer-flow](https://github.com/bytedance/deer-flow) | Bytedance Ltd. and DeerFlow Authors | MIT | verbatim (1) + guide (1) | 2 |
 | [open-deep-research](https://github.com/nickscamara/open-deep-research) | Vercel, Inc. (upstream template) / nickscamara | Apache-2.0 | guide (1) | 1 |
-| [anthropics](https://github.com/anthropics/skills) | Anthropic | Apache-2.0 | verbatim (20) | 20 |
-| [ecc](https://github.com/affaan-m/ECC) | Affaan Mustafa | MIT | verbatim (929) | 929 |
+| [anthropics](https://github.com/anthropics/skills) | Anthropic | Apache-2.0 | verbatim (19) | 19 |
+| [ecc](https://github.com/affaan-m/ECC) | Affaan Mustafa | MIT | verbatim (944) | 944 |
 | [mattpocock](https://github.com/mattpocock/skills) | Matt Pocock | MIT | verbatim (39) | 39 |
 | [mck-ppt-design](https://github.com/likaku/Mck-ppt-design-skill) | likaku | Apache-2.0 | verbatim (1) | 1 |
 | [presentation-skill](https://github.com/siril9/presentation-skill) | Siril Sengolraj | MIT | verbatim (1) | 1 |
@@ -49,7 +49,7 @@ Every skill in this repository is either a verbatim copy of an upstream skill, o
 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | Leonxlnx | MIT | verbatim (1) | 1 |
 | [agent-reach](https://github.com/Panniantong/Agent-Reach) | Panniantong | MIT | verbatim (1) | 1 |
 | [impeccable](https://github.com/pbakaus/impeccable) | pbakaus | Apache-2.0 | verbatim (1) | 1 |
-| [archify](https://github.com/tt-a1i/archify) | tt-a1i | Apache-2.0 | verbatim (5) | 5 |
+| [archify](https://github.com/tt-a1i/archify) | tt-a1i | Apache-2.0 | verbatim (6) | 6 |
 | [understand-anything](https://github.com/Egonex-AI/Understand-Anything) | Egonex-AI | MIT | verbatim (9) | 9 |
 | [hyperframes](https://github.com/heygen-com/hyperframes) | heygen-com | Apache-2.0 | verbatim (16) | 16 |
 | [security-audit](https://github.com/cloudflare/security-audit-skill) | cloudflare | MIT | verbatim (1) | 1 |
@@ -59,7 +59,7 @@ Every skill in this repository is either a verbatim copy of an upstream skill, o
 | [i-have-adhd](https://github.com/ayghri/i-have-adhd) | ayghri | MIT | verbatim (1) | 1 |
 | [marketingskills](https://github.com/coreyhaines31/marketingskills) | coreyhaines31 | MIT | verbatim (53) | 53 |
 | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | K-Dense-AI | MIT | verbatim (177) | 177 |
-| [emilkowalski](https://github.com/emilkowalski/skills) | emilkowalski | MIT | verbatim (19) | 19 |
+| [emilkowalski](https://github.com/emilkowalski/skills) | emilkowalski | MIT | verbatim (20) | 20 |
 | [hallmark](https://github.com/Nutlope/hallmark) | Nutlope | MIT | verbatim (1) | 1 |
 | [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | obsidianmd | MIT | verbatim (7) | 7 |
 | [agent-browser](https://github.com/vercel-labs/agent-browser) | vercel-labs | Apache-2.0 | verbatim (12) | 12 |

@@ -43,6 +43,10 @@ UNREACHABLE = "unreachable"
 SCHEMA_DRIFT = "schema-drift"
 SKIPPED_UNCONFIGURED = "skipped-unconfigured"
 
+# The exit code alone also means clarification in hosted mode.
+STRICT_EXIT_CODE = 3
+STRICT_EXIT_PREFIX = "[last30days] strict-exit: degraded sources: "
+
 # Prefer the failure whose remediation matters most when several requests fail.
 FAILURE_SPECIFICITY = {
     AUTH_FAILED: 0,
@@ -107,12 +111,13 @@ def probe_command(
     callers pass a status/version subcommand, not a mutating one.
     """
     name = command[0] if command else ""
-    if not name or shutil.which(name) is None:
+    resolved = shutil.which(name) if name else None
+    if resolved is None:
         return SourceHealth(name=name, state=MISSING, reason=f"{name or 'command'} not found on PATH")
 
     try:
         proc = subprocess.run(
-            command,
+            [resolved, *command[1:]],
             capture_output=True,
             text=True,
             timeout=timeout,
@@ -167,8 +172,20 @@ PRINTING_PRESS_NPM = "@mvanhorn/printing-press-library@0.1.27"
 # digg-pp-cli: 2026.10.1 is the first release whose `search` takes --topic,
 # the flag the engine sends when `search --help` lists no --sort. Earlier
 # releases reject the call outright.
+#
+# techmeme-pp-cli: 2026.11.1 is the first release whose `search` takes --pages
+# (printing-press-library #2470), so a run reads past Techmeme's first 10 hits.
+# It also emits a dated record per headline (since 2026.9.1, #1440), which the
+# engine needs to window hits to the run. Older releases still work, one page.
 MIN_HELPER_VERSIONS: Dict[str, Tuple[int, ...]] = {
     "digg-pp-cli": (2026, 10, 1),
+    "techmeme-pp-cli": (2026, 11, 1),
+}
+
+# Why an older helper falls short, for doctor's detail line, when it still runs
+# in a reduced form. A helper absent here cannot be called below its minimum.
+MIN_HELPER_SHORTFALL: Dict[str, str] = {
+    "techmeme-pp-cli": "it still runs but reads only Techmeme's first 10 results; upgrade to read more pages",
 }
 
 _VERSION_RE = re.compile(r"\d+(?:\.\d+)+")
@@ -227,8 +244,8 @@ _FALLBACK_PRESCRIPTIONS: Dict[str, Tuple[str, str]] = {
         "reinstall ffmpeg (https://ffmpeg.org/download.html); the current binary won't run",
     ),
     "grok": (
-        "install the Grok CLI: curl -fsSL https://x.ai/cli/install.sh | bash, then run `grok login`",
-        "reinstall the Grok CLI: curl -fsSL https://x.ai/cli/install.sh | bash; the current binary won't run",
+        "install the Grok CLI: npm install -g @xai-official/grok (or the installer at https://x.ai/cli/install.sh), then run `grok login`",
+        "reinstall the Grok CLI: npm install -g @xai-official/grok@latest (or the installer at https://x.ai/cli/install.sh); the current binary won't run",
     ),
 }
 
@@ -405,6 +422,52 @@ def windows_printing_press_bin_dir() -> Optional[Path]:
     return Path(local_app) / "Programs" / "PrintingPress" / "bin"
 
 
+def add_managed_bin_dir_to_path() -> Optional[Path]:
+    """Append the Windows Printing Press bin dir to this process's PATH.
+
+    The Printing Press installer drops its CLIs (Digg, arXiv, Techmeme,
+    Yahoo Finance, ...) in ``%LOCALAPPDATA%/Programs/PrintingPress/bin`` and
+    does not put that dir on the user PATH, so every source gated on
+    ``shutil.which`` stayed off until the user edited PATH by hand (#1434).
+    The dir holds only installer-managed binaries, so appending it (lowest
+    precedence) is safe. Returns the dir when it was added, else ``None``.
+    """
+    directory = windows_printing_press_bin_dir()
+    if directory is None or not directory.is_dir():
+        return None
+    current = os.environ.get("PATH", "")
+    entries = {os.path.normcase(os.path.normpath(p)) for p in current.split(os.pathsep) if p}
+    if os.path.normcase(os.path.normpath(str(directory))) in entries:
+        return None
+    os.environ["PATH"] = f"{current}{os.pathsep}{directory}" if current else str(directory)
+    return directory
+
+
+def path_edit_example(directory: str) -> str:
+    """A copy-pasteable command that puts ``directory`` on PATH for this OS.
+
+    POSIX gets the shell ``export``; Windows gets a PowerShell command that
+    persists the dir on the user PATH (an ``export`` line with a Windows path
+    neither runs in PowerShell nor survives a restart).
+    """
+    if os.name == "nt":
+        # PowerShell single-quoted strings escape an apostrophe by doubling it
+        # (a C:\Users\O'Brien path would otherwise end the string early).
+        quoted = directory.replace("'", "''")
+        return (
+            "[Environment]::SetEnvironmentVariable('Path', "
+            "[Environment]::GetEnvironmentVariable('Path', 'User') + "
+            f"';{quoted}', 'User')"
+        )
+    return f'export PATH="{directory}:$PATH"'
+
+
+def path_edit_prescription(directory: str, name: str) -> str:
+    """Prescription text for a binary that sits in ``directory`` off PATH."""
+    restart = " then restart your agent host" if os.name == "nt" else ""
+    return f"add {directory} to PATH (e.g. {path_edit_example(directory)}){restart} so {name} resolves"
+
+
 def installer_bin_dirs() -> List[Path]:
     """Installer-managed bin dirs shared with setup_wizard's Digg candidates.
 
@@ -495,7 +558,7 @@ def _probe_dependency_uncached(name: str, timeout: float) -> DependencyProbe:
                 name=name,
                 status=MISSING,
                 detail=f"{name} is installed at {off_path} but that directory is not on this process's PATH",
-                prescription=f'add {hint} to PATH (e.g. export PATH="{hint}:$PATH") so {name} resolves',
+                prescription=path_edit_prescription(hint, name),
                 owner_pkg_manager="",
                 off_path=True,
             )
@@ -508,7 +571,7 @@ def _probe_dependency_uncached(name: str, timeout: float) -> DependencyProbe:
             owner_pkg_manager=manager,
         )
 
-    command = [name] + _VERSION_ARGS.get(name, ["--version"])
+    command = [resolved] + _VERSION_ARGS.get(name, ["--version"])
     try:
         cleanup_grace = 0.1
         proc = subproc.run_with_timeout(
@@ -555,7 +618,8 @@ def _probe_dependency_uncached(name: str, timeout: float) -> DependencyProbe:
         return DependencyProbe(
             name=name,
             status=OK,
-            detail=f"{version} (older than {minimum}, the oldest the engine can call)",
+            detail=f"{version} (older than {minimum}; "
+            f"{MIN_HELPER_SHORTFALL.get(name, 'the oldest the engine can call')})",
             prescription=prescription,
             owner_pkg_manager=manager,
             outdated=True,
